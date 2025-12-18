@@ -1,25 +1,26 @@
-import logo from './logo.svg';
-import './App.css';
+import "./App.css";
+import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
+import CardPage from "./CardPage";
+import NotFound from "./NotFound";
+import cards from "./data/cards.json";
 
-function App() {
+export default function App() {
+  const firstId = cards?.[0]?.id ?? 1;
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <BrowserRouter>
+      <Routes>
+        {/* if user opens "/" go to first card */}
+        <Route path="/" element={<Navigate to={`/p/${firstId}`} replace />} />
+
+        <Route path="/p/:id" element={<CardPage />} />
+
+        {/* not found page */}
+        <Route path="/not-found" element={<NotFound />} />
+
+        {/* any other url */}
+        <Route path="*" element={<Navigate to="/not-found" replace />} />
+      </Routes>
+    </BrowserRouter>
   );
 }
-
-export default App;

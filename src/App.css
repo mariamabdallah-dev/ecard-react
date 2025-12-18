@@ -1,38 +1,249 @@
-.App {
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&display=swap');
+
+body {
+  background: #f2f2f2;
+  font-family: Arial, sans-serif;
+}
+
+@media (min-width: 992px) {
+ .MainBox {
+  margin: 0 auto;
+  max-width: 800px;
+  margin-bottom: 20px;
+}
+}
+.MainBox {
+  background: white;
+  overflow: hidden;
+}
+
+.MainImage img {
+  width: 100%;
+  object-fit: cover;
+}
+
+.GoldLine {
+  height: 6px;
+  background-color: #d4a24f;
+}
+
+.Name {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 0;
+  line-height: 25px;
+}
+
+.Title {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+
+.Logo {
+  margin: 25px auto;
+}
+
+
+
+.ContentBox {
   text-align: center;
+  /* name & title stay centered */
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.Contact {
+  max-width: 420px;
+  margin: 25px auto 0 auto;
+  /* center the block */
+  text-align: justify;
+  /* justify text */
+  font-size: 16px;
+  line-height: 1.8;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.Contact div,
+.Contact a {
+  display: block;
+  text-align: justify;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.Contact a {
+  color: black;
+  text-decoration: none;
+}
+
+.contactCard {
+  max-width: 760px;
+  padding: 24px 28px;
+  background: #fff;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+
+.contactLeft {
+  text-align: left;
+}
+
+.contactLeft .contactName {
+  font-family: 'Nunito Sans', sans-serif;
+  font-size: 2rem;
+  font-weight: 800;
+  line-height: 2.25rem;
+  color: #000;
+  width: 300px;
+}
+
+.contactLeft .contactTitle {
+  font-family: 'Nunito Sans', sans-serif;
+  font-size: 1.25rem;
+  line-height: 2rem;
+  font-weight: 600;
+  margin-bottom: 14px;
+  color: #000;
+  width: 285px;
+}
+
+.contactLink {
+  display: inline-block;
+  font-family: 'Nunito Sans', sans-serif;
+  font-size: 16px;
+  line-height: 1;
+  color: #000;
+  text-decoration: none;
+}
+
+.contactLines {
+  margin-top: 6px;
+}
+
+.contactLine {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: 'Nunito Sans', sans-serif;
+  font-size: 16px;
+  line-height: 1;
+  color: #000;
+  margin: 8px 0;
+}
+
+.contactLine .icon {
+  width: 28px;
+  display: inline-flex;
+  justify-content: center;
+}
+
+.contactRight {
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
+  padding-left: 22px;
+  margin-top: 70px;
+}
+
+
+.circleBtn {
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  border: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.circleBtnDark {
+  background: #0c2b2a;
+  color: #fff;
+}
+
+.circleBtnGold {
+  background: #d39a3a;
+  color: #fff;
+}
+
+.saveText {
+  margin-top: 10px;
+  font-family: 'Nunito Sans', sans-serif;
+  font-size: 11px;
+  color: #000;
+}
+
+.map {
+  text-decoration: none;
+  background-color: #092826;
+  width: 35px;
+  display: block;
+  border-radius: 50%;
   color: white;
+  text-align: center;
+  margin-top: 15px;
+  height: 35px;
+  overflow: hidden;
 }
 
-.App-link {
-  color: #61dafb;
+.map.phone {
+  background-color: #cb8f3f !important;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+.map img {
+  width: 15px;
+  margin-top: 10px;
+}
+
+.fa-phone-alt:before {
+  content: "\f879";
+}
+
+
+.notFoundBtn {
+  display: inline-block;
+  padding: 12px 18px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  background: #dca04a;
+  /* your gold */
+  color: #fff;
+}
+
+.notFoundBtn:hover {
+  opacity: 0.9;
+}
+
+.NotFoundPage {
+  margin-top: 20%;
+  max-width: 700px;
+  text-align: center;
+}
+.NotFoundPage .MainImage img {
+  width: auto;
+}
+@media (max-width: 991px) {
+  .MainBox {
+    margin: 10px 11px;
   }
-  to {
-    transform: rotate(360deg);
-  }
+  .Logo {
+    margin: 7px auto;
+}
+.Logo img{
+      width: 135px;
+}
+.contactCard {
+    padding: 6px 28px;
+}
+.contactLeft .contactName {
+    font-size: 1.5rem;
+    width: 100%;
+}
+.contactLeft .contactTitle {
+    font-size: 1rem;
+    margin-bottom: 3px;
+    width: 100%;
+}
 }

@@ -1,0 +1,91 @@
+[
+  {
+    "id": 1,
+    "name": "Salah Sukkar",
+    "title": "CEO",
+    "image": "/images/1.jpg",
+    "website": "https://www.sheyaaka.com",
+    "phones1": "+961 1 790 555",
+    "phones2": "+961 3 347 729",
+    "phones3": "+971 52 888 50 50",
+    "email": "salah@sheyaaka.com"
+  },
+  {
+    "id": 2,
+    "name": "Omar Sukkar",
+    "title": "General Manager",
+    "image": "/images/2.jpg",
+    "website": "https://www.sheyaaka.com",
+    "phones1": "+961 1 790 555",
+    "phones2": "+961 3 744 013",
+    "phones3": "+971 52 520 0189",
+    "email": "omar@sheyaaka.com"
+  },
+  {
+    "id": 3,
+    "name": "Hussein Bassam",
+    "title": "Software Development Manager",
+    "image": "/images/3.jpg",
+    "website": "https://www.sheyaaka.com",
+    "phones1": "+961 1 790 555",
+    "phones2": "+961 78 804 596",
+    "phones3": null,
+    "email": "husseinbassam@sheyaaka.com"
+  },
+  {
+    "id": 4,
+    "name": "Dr. Rock-Antoine Mehanna",
+    "title": "Group Strategic Advisor",
+    "image": "/images/4.jpg",
+    "website": "https://www.sheyaaka.com",
+    "phones1": "+971 50 457 2502",
+    "phones2": "+971 58 976 3762",
+    "phones3": "+961 3 309 099",
+    "email": "rock@sheyaaka.com"
+  },
+  {
+    "id": 5,
+    "name": "Tony Choufany",
+    "title": "Managing Director",
+    "image": "/images/5.jpg",
+    "website": "https://www.sheyaaka.com",
+    "phones1": "+971 50 457 2502",
+    "phones2": "+971 4 554 8658",
+    "phones3": null,
+    "email": "tony@sheyaaka.com"
+  },
+  {
+    "id": 6,
+    "name": "Farah Itani",
+    "title": "Operations Manager",
+    "image": "/images/6.jpg",
+    "website": "https://www.sheyaaka.com",
+    "phones1": "+961 1 790 555",
+    "phones2": "+961 3 013 976",
+    "phones3": null,
+    "email": "farahitani@sheyaaka.com"
+  },
+    {
+    "id": 7,
+    "name": "Hamid Salam",
+    "title": "Business Developer",
+    "image": "/images/7.jpg",
+    "website": "https://www.sheyaaka.com",
+    "phones1": "+971 58 823 5815",
+    "phones2": "+971 58 823 5815",
+    "phones3": null,
+    "email": "hamidsalam@sheyaaka.com"
+  },
+    {
+    "id": 8,
+    "name": "Rajatha Puttappa",
+    "title": "Business Developer",
+    "image": "/images/8.jpg",
+    "website": "https://www.sheyaaka.com",
+    "phones1": "+971 4 554 8658",
+    "phones2": "+971 4 554 8658",
+    "phones3": null,
+    "email": "rajatha.puttappa@sheyaaka.com"
+  }
+
+]
